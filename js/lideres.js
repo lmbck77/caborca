@@ -103,24 +103,54 @@ function valorFormateado(valor, formato) {
   return String(valor);
 }
 
+// Columnas completas que se muestran SIEMPRE, sin importar qué estadística
+// se haya elegido para ordenar — solo cambia el orden del top 10 y cuál
+// columna queda resaltada.
+const COLUMNAS_BATEO = [
+  { campo: 'jj', titulo: 'JJ' }, { campo: 'vb', titulo: 'VB' }, { campo: 'ca', titulo: 'CA' },
+  { campo: 'h', titulo: 'H' }, { campo: 'dobles', titulo: '2B' }, { campo: 'triples', titulo: '3B' },
+  { campo: 'hr', titulo: 'HR' }, { campo: 'ci', titulo: 'CI' }, { campo: 'bb', titulo: 'BB' },
+  { campo: 'k', titulo: 'K' }, { campo: 'br', titulo: 'BR' },
+  { campo: 'avg', titulo: 'AVG', formato: 'avg' }, { campo: 'obp', titulo: 'OBP', formato: 'avg' },
+  { campo: 'slg', titulo: 'SLG', formato: 'avg' }, { campo: 'ops', titulo: 'OPS', formato: 'avg' },
+];
+
+const COLUMNAS_PITCHEO = [
+  { campo: 'j', titulo: 'J' }, { campo: 'g', titulo: 'G' }, { campo: 'p', titulo: 'P' },
+  { campo: 'sv', titulo: 'SV' }, { campo: 'ip', titulo: 'IP', usaOuts: true },
+  { campo: 'h', titulo: 'H' }, { campo: 'c', titulo: 'C' }, { campo: 'cl', titulo: 'CL' },
+  { campo: 'bb', titulo: 'BB' }, { campo: 'k', titulo: 'K' },
+  { campo: 'era', titulo: 'ERA', formato: 'era' }, { campo: 'whip', titulo: 'WHIP', formato: 'era' },
+];
+
 function tablaTop10(filas, statDef, esBateo) {
   let elegibles = filas;
   if (esBateo && statDef.minVB) elegibles = filas.filter(f => f.vb >= statDef.minVB);
   if (!esBateo && statDef.minIP) elegibles = filas.filter(f => (f.outs / 3) >= statDef.minIP);
   if (elegibles.length === 0) elegibles = filas; // si nadie califica el mínimo, mostramos a todos igual
 
-  const campo = statDef.id;
+  const campoOrden = statDef.id;
   const orden = statDef.orden ?? 'desc';
-  const top = [...elegibles].sort((a,b) => orden === 'desc' ? b[campo] - a[campo] : a[campo] - b[campo]).slice(0, 10);
+  const top = [...elegibles].sort((a,b) => orden === 'desc' ? b[campoOrden] - a[campoOrden] : a[campoOrden] - b[campoOrden]).slice(0, 10);
 
   if (top.length === 0) {
     return `<div class="empty">Sin datos de ${statDef.etiqueta.toLowerCase()} todavía.</div>`;
   }
 
+  const columnas = esBateo ? COLUMNAS_BATEO : COLUMNAS_PITCHEO;
+
   return `
+    <p style="color:var(--text-dim); font-size:12px; margin:-4px 0 12px;">
+      Ordenado por <b>${statDef.titulo}</b> — se muestra la estadística completa de cada jugador.
+    </p>
     <div class="table-scroll">
       <table class="standing-table">
-        <thead><tr><th>#</th><th>Jugador</th><th>Equipo</th><th>${esBateo ? 'JJ' : 'J'}</th><th>${statDef.titulo}</th></tr></thead>
+        <thead>
+          <tr>
+            <th>#</th><th style="text-align:left;">Jugador</th><th style="text-align:left;">Equipo</th>
+            ${columnas.map(c => `<th class="${c.campo === campoOrden ? 'lideres-col-activa' : ''}">${c.titulo}</th>`).join('')}
+          </tr>
+        </thead>
         <tbody>
           ${top.map((f,i) => `
             <tr>
@@ -129,8 +159,11 @@ function tablaTop10(filas, statDef, esBateo) {
                 <a href="${RUTA_IMG}jugador/index.html?id=${f.jugador.id}" class="jugador-link">${f.jugador.nombre}</a>
               </td>
               <td style="text-align:left; font-size:12px; color:var(--text-dim);">${f.equipo?.nombre ?? '—'}</td>
-              <td>${esBateo ? f.jj : f.j}</td>
-              <td class="mono" style="font-weight:700;">${valorFormateado(f[campo], statDef.formato)}</td>
+              ${columnas.map(c => {
+                const valorCrudo = c.usaOuts ? outsAIp(f.outs) : f[c.campo];
+                const valor = valorFormateado(valorCrudo, c.formato ?? 'entero');
+                return `<td class="mono ${c.campo === campoOrden ? 'lideres-col-activa' : ''}">${valor}</td>`;
+              }).join('')}
             </tr>
           `).join('')}
         </tbody>

@@ -1,5 +1,5 @@
-const OWNER = 'lmbck77';
-const REPO = 'caborca';
+const OWNER = 'REEMPLAZA_CON_TU_USUARIO_GITHUB';
+const REPO = 'REEMPLAZA_CON_TU_REPO';
 const BRANCH = 'main';
 
 const CATEGORIAS_CAP = [

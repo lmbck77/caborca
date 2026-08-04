@@ -1,23 +1,23 @@
 /* ===== JK77 Caborca — sistema visual =====
-   Paleta oficial (tomada del escudo JK77): negro + dorado + rojo + blanco.
+   Paleta oficial (tomada del escudo JK77): rojo (predominante) + dorado (secundario) + blanco (apoyo) + negro (solo detalles/contraste).
    Display: Teko (condensada, marcador de estadio)
    Body: Inter | Datos/entradas: JetBrains Mono
 */
 :root{
-  --navy: #17140f;
-  --navy-2: #262019;
-  --navy-3: #3d3222;
+  --navy: #7a2418;
+  --navy-2: #5c1a11;
+  --navy-3: #9c3826;
   --baby: #d9d2ac;
   --baby-soft: #f6f1e2;
   --gold: #b8923f;
   --gold-bright: #dcb85f;
-  --red: #8c2d20;
-  --red-bright: #b8412e;
+  --red: #17140f;
+  --red-bright: #262019;
   --white: #ffffff;
   --bg: #faf7ef;
-  --ink: #211b14;
-  --text-dim: #83786c;
-  --line: #e8ddc8;
+  --ink: #201a15;
+  --text-dim: #8a7b6c;
+  --line: #ecdfc9;
   --win: #96771f;
   --radius: 14px;
   --radius-sm: 8px;
@@ -616,6 +616,10 @@ a{ color: inherit; text-decoration: none; }
 /* ===== JK77 — extensiones para Dashboard, Jugador y Captura ===== */
 .jugador-link{ color: var(--navy); text-decoration: none; border-bottom: 1px dashed var(--gold); }
 .jugador-link:hover{ color: var(--red); border-bottom-color: var(--red); }
+
+.lideres-col-activa{ background: rgba(184,146,63,0.16); }
+th.lideres-col-activa{ background: var(--gold) !important; color: var(--navy) !important; }
+td.lideres-col-activa{ font-weight: 700; color: var(--navy); }
 
 .dash-resumen{
   display:grid; gap: 14px;
