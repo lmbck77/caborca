@@ -4,9 +4,9 @@
 # al conectar este repositorio.
 backend:
   name: git-gateway
-  repo: github.com/lmbck77/caborca
+  repo: lmbck77/caborca
   branch: main
-  identity_url: https://auth.decapbridge.com/sites/REEMPLAZA-CON-TU-ID-DE-DECAPBRIDGE
+  identity_url: https://auth.decapbridge.com/sites/2d919110-b4a1-46f4-81e7-0c7ad58c1079
   gateway_url: https://gateway.decapbridge.com
 
   commit_messages:
