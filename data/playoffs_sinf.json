@@ -1,0 +1,90 @@
+{
+  "series": [
+    {
+      "id": "sinf-semiA",
+      "temporada": "2026-2",
+      "ronda": "Semifinal",
+      "equipoA": "sinf-CENTAU01",
+      "equipoB": "sinf-BRAVOS08",
+      "juegos": [
+        {
+          "jugado": "true",
+          "numero": 1,
+          "fecha": "2026-08-23",
+          "marcador_a": 3,
+          "marcador_b": 1
+        },
+        {
+          "jugado": "true",
+          "numero": 2,
+          "fecha": "2026-08-30",
+          "marcador_a": 2,
+          "marcador_b": 1
+        }
+      ],
+      "mvp_serie": ""
+    },
+    {
+      "id": "sinf-semiB",
+      "temporada": "2026-2",
+      "ronda": "Semifinal",
+      "equipoA": "sinf-TRIGUE03",
+      "equipoB": "sinf-SERPIE02",
+      "juegos": [
+        {
+          "jugado": "true",
+          "numero": 1,
+          "fecha": "2026-08-23",
+          "marcador_a": 6,
+          "marcador_b": 4
+        },
+        {
+          "jugado": "true",
+          "numero": 2,
+          "fecha": "2026-08-30",
+          "marcador_a": 4,
+          "marcador_b": 9
+        },
+        {
+          "jugado": "true",
+          "numero": 3,
+          "fecha": "2026-09-06",
+          "marcador_a": 4,
+          "marcador_b": 8
+        }
+      ],
+      "mvp_serie": ""
+    },
+    {
+      "id": "sinf-final",
+      "temporada": "2026-2",
+      "ronda": "Final",
+      "equipoA": "sinf-CENTAU01",
+      "equipoB": "sinf-SERPIE02",
+      "juegos": [
+        {
+          "jugado": "true",
+          "numero": 1,
+          "fecha": "2026-08-23",
+          "marcador_a": 7,
+          "marcador_b": 8
+        },
+        {
+          "jugado": "true",
+          "numero": 2,
+          "fecha": "2026-08-30",
+          "marcador_a": 6,
+          "marcador_b": 1
+        },
+        {
+          "jugado": "true",
+          "numero": 3,
+          "fecha": "2026-09-06",
+          "marcador_a": 7,
+          "marcador_b": 5
+        }
+      ],
+      "mvp_serie": "GERARDO ROMERO"
+    }
+  ]
+}

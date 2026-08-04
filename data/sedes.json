@@ -1,0 +1,7 @@
+{
+  "sedes": [
+    { "id": "estadio-jk77", "nombre": "Estadio JK77" },
+    { "id": "campo-municipal", "nombre": "Campo Municipal Caborca" },
+    { "id": "campo-norte", "nombre": "Campo Deportivo Norte" }
+  ]
+}

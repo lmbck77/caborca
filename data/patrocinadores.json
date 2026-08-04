@@ -1,0 +1,7 @@
+{
+  "patrocinadores": [
+    { "nombre": "JK77", "logo": "img/equipos/logo-jk77.png", "url": "" },
+    { "nombre": "LOS PIONEROS STEAK", "logo": "img/equipos/placeholder.svg", "url": "" },
+    { "nombre": "EL PEDREGAL", "logo": "img/equipos/placeholder.svg", "url": "" }
+  ]
+}

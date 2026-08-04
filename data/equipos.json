@@ -1,0 +1,196 @@
+{
+  "equipos": [
+    {
+      "id": "pf-CAÑERO01",
+      "nombre": "Cañeros de El Claro",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "pf"
+      ]
+    },
+    {
+      "id": "pf-PIRATA02",
+      "nombre": "Piratas de Bella Vista",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "pf"
+      ]
+    },
+    {
+      "id": "pf-AGUILA03",
+      "nombre": "Aguilas de JK77",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "pf"
+      ]
+    },
+    {
+      "id": "pf-CARDEN04",
+      "nombre": "Cardenales de Bella Vista",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "pf"
+      ]
+    },
+    {
+      "id": "pf-RAYOS05",
+      "nombre": "Rayos de El Claro",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "pf"
+      ]
+    },
+    {
+      "id": "pf-PANTER06",
+      "nombre": "Panteras de Norte",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "pf"
+      ]
+    },
+    {
+      "id": "pf-HALCON07",
+      "nombre": "Halcones de La Ciudad",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "pf"
+      ]
+    },
+    {
+      "id": "pf-TOROS08",
+      "nombre": "Toros de La Ciudad",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "pf"
+      ]
+    },
+    {
+      "id": "sf-TUZOS01",
+      "nombre": "Tuzos de Caborca",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sf"
+      ]
+    },
+    {
+      "id": "sf-VAQUER02",
+      "nombre": "Vaqueros de La Ciudad",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sf"
+      ]
+    },
+    {
+      "id": "sf-CAMOTE03",
+      "nombre": "Camoteros de La Ciudad",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sf"
+      ]
+    },
+    {
+      "id": "sf-SULTAN04",
+      "nombre": "Sultanes de JK77",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sf"
+      ]
+    },
+    {
+      "id": "sf-LEONES05",
+      "nombre": "Leones de Sonora",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sf"
+      ]
+    },
+    {
+      "id": "sf-CIMARR06",
+      "nombre": "Cimarrones de Bella Vista",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sf"
+      ]
+    },
+    {
+      "id": "sf-ESCORP07",
+      "nombre": "Escorpiones de Norte",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sf"
+      ]
+    },
+    {
+      "id": "sf-COYOTE08",
+      "nombre": "Coyotes de Norte",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sf"
+      ]
+    },
+    {
+      "id": "sinf-CENTAU01",
+      "nombre": "Centauros de JK77",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sinf"
+      ]
+    },
+    {
+      "id": "sinf-SERPIE02",
+      "nombre": "Serpientes de JK77",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sinf"
+      ]
+    },
+    {
+      "id": "sinf-TRIGUE03",
+      "nombre": "Trigueros de La Ciudad",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sinf"
+      ]
+    },
+    {
+      "id": "sinf-PIÑERO04",
+      "nombre": "Piñeros de Norte",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sinf"
+      ]
+    },
+    {
+      "id": "sinf-VIKING05",
+      "nombre": "Vikingos de Caborca",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sinf"
+      ]
+    },
+    {
+      "id": "sinf-VENADO06",
+      "nombre": "Venados de Caborca",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sinf"
+      ]
+    },
+    {
+      "id": "sinf-NARANJ07",
+      "nombre": "Naranjeros de Bella Vista",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sinf"
+      ]
+    },
+    {
+      "id": "sinf-BRAVOS08",
+      "nombre": "Bravos de Caborca",
+      "logo": "img/equipos/placeholder.svg",
+      "categorias": [
+        "sinf"
+      ]
+    }
+  ]
+}

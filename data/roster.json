@@ -1,0 +1,3784 @@
+{
+  "jugadores": [
+    {
+      "id": "RAFAELFUE",
+      "nombre": "RAFAEL FUENTES",
+      "numero": "17",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "VICENTEVE",
+      "nombre": "VICENTE VEGA",
+      "numero": "35",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GERARDOGO",
+      "nombre": "GERARDO GONZALEZ",
+      "numero": "36",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARDELGA",
+      "nombre": "OMAR DELGADO",
+      "numero": "24",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "EDUARDODU",
+      "nombre": "EDUARDO DUARTE",
+      "numero": "5",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOOR",
+      "nombre": "RODRIGO ORTIZ",
+      "numero": "50",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JESUSORTI",
+      "nombre": "JESUS ORTIZ",
+      "numero": "7",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HECTORVEG",
+      "nombre": "HECTOR VEGA",
+      "numero": "41",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FERNANDOC",
+      "nombre": "FERNANDO CHAVEZ",
+      "numero": "23",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOMO",
+      "nombre": "RODRIGO MORALES",
+      "numero": "45",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PEDROLOPE",
+      "nombre": "PEDRO LOPEZ",
+      "numero": "39",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FERNANDOC2",
+      "nombre": "FERNANDO CABRERA",
+      "numero": "47",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FERNANDOV",
+      "nombre": "FERNANDO VEGA",
+      "numero": "25",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CAÑERO01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASCONT",
+      "nombre": "TOMAS CONTRERAS",
+      "numero": "15",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALBERTORO",
+      "nombre": "ALBERTO ROBLES",
+      "numero": "50",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOROD",
+      "nombre": "SERGIO RODRIGUEZ",
+      "numero": "52",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IVANMORAL",
+      "nombre": "IVAN MORALES",
+      "numero": "5",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JORGEDUAR",
+      "nombre": "JORGE DUARTE",
+      "numero": "21",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PEDROCORT",
+      "nombre": "PEDRO CORTES",
+      "numero": "26",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ADRIANFLO",
+      "nombre": "ADRIAN FLORES",
+      "numero": "17",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERFIE",
+      "nombre": "JAVIER FIERRO",
+      "numero": "36",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ARTUROFIE",
+      "nombre": "ARTURO FIERRO",
+      "numero": "38",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LEONARDOG",
+      "nombre": "LEONARDO GUZMAN",
+      "numero": "24",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MANUELPEN",
+      "nombre": "MANUEL PENA",
+      "numero": "32",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "XIMENAHER",
+      "nombre": "XIMENA HERNANDEZ",
+      "numero": "8",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARTORRE",
+      "nombre": "OMAR TORRES",
+      "numero": "51",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLOFUEN",
+      "nombre": "PABLO FUENTES",
+      "numero": "25",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PIRATA02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ADRIANRIO",
+      "nombre": "ADRIAN RIOS",
+      "numero": "17",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSEIBARR",
+      "nombre": "JOSE IBARRA",
+      "numero": "47",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SALVADORC",
+      "nombre": "SALVADOR CABRERA",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "YAHIRZAMO",
+      "nombre": "YAHIR ZAMORA",
+      "numero": "22",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAMONAGUI",
+      "nombre": "RAMON AGUILAR",
+      "numero": "11",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSEESTRA",
+      "nombre": "JOSE ESTRADA",
+      "numero": "33",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FELIPEPER",
+      "nombre": "FELIPE PEREZ",
+      "numero": "41",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARPENA",
+      "nombre": "OMAR PENA",
+      "numero": "39",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RICARDOCH",
+      "nombre": "RICARDO CHAVEZ",
+      "numero": "35",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSEFUENT",
+      "nombre": "JOSE FUENTES",
+      "numero": "21",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JUANSANCH",
+      "nombre": "JUAN SANCHEZ",
+      "numero": "24",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERHER",
+      "nombre": "JAVIER HERNANDEZ",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JESUSGONZ",
+      "nombre": "JESUS GONZALEZ",
+      "numero": "32",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "XIMENACAB",
+      "nombre": "XIMENA CABRERA",
+      "numero": "50",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-AGUILA03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGONU",
+      "nombre": "RODRIGO NUNEZ",
+      "numero": "36",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ARTURORIO",
+      "nombre": "ARTURO RIOS",
+      "numero": "39",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAULCABRE",
+      "nombre": "RAUL CABRERA",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASVARG",
+      "nombre": "TOMAS VARGAS",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IVANBELTR",
+      "nombre": "IVAN BELTRAN",
+      "numero": "42",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINRIO",
+      "nombre": "MARTIN RIOS",
+      "numero": "29",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERORT",
+      "nombre": "JAVIER ORTIZ",
+      "numero": "5",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JUANESPIN",
+      "nombre": "JUAN ESPINOZA",
+      "numero": "15",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOGAR",
+      "nombre": "SERGIO GARCIA",
+      "numero": "41",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOLOP",
+      "nombre": "SERGIO LOPEZ",
+      "numero": "3",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MIGUELPEN",
+      "nombre": "MIGUEL PENA",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOCO",
+      "nombre": "RODRIGO CORTES",
+      "numero": "14",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-CARDEN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "VICENTESI",
+      "nombre": "VICENTE SILVA",
+      "numero": "37",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERNUN",
+      "nombre": "JAVIER NUNEZ",
+      "numero": "52",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "EDUARDOPE",
+      "nombre": "EDUARDO PEREZ",
+      "numero": "7",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLOALVA",
+      "nombre": "PABLO ALVAREZ",
+      "numero": "28",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ADRIANEST",
+      "nombre": "ADRIAN ESTRADA",
+      "numero": "4",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PEDROZAMO",
+      "nombre": "PEDRO ZAMORA",
+      "numero": "26",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "DANIELPER",
+      "nombre": "DANIEL PEREZ",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "EDUARDOCA",
+      "nombre": "EDUARDO CABRERA",
+      "numero": "29",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLODIAZ",
+      "nombre": "PABLO DIAZ",
+      "numero": "18",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERLOP",
+      "nombre": "JAVIER LOPEZ",
+      "numero": "55",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FRANCISCO",
+      "nombre": "FRANCISCO HERNANDEZ",
+      "numero": "42",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSEGONZA",
+      "nombre": "JOSE GONZALEZ",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-RAYOS05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OSCARCORT",
+      "nombre": "OSCAR CORTES",
+      "numero": "31",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IVANHERNA",
+      "nombre": "IVAN HERNANDEZ",
+      "numero": "11",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSERAMOS",
+      "nombre": "JOSE RAMOS",
+      "numero": "17",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAMONAGUI2",
+      "nombre": "RAMON AGUILAR",
+      "numero": "45",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IGNACIOBE",
+      "nombre": "IGNACIO BELTRAN",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RICARDOVA",
+      "nombre": "RICARDO VARGAS",
+      "numero": "19",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "CARLOSESP",
+      "nombre": "CARLOS ESPINOZA",
+      "numero": "48",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "CARLOSFIE",
+      "nombre": "CARLOS FIERRO",
+      "numero": "21",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "CARLOSESP2",
+      "nombre": "CARLOS ESPINOZA",
+      "numero": "33",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FERNANDOH",
+      "nombre": "FERNANDO HERNANDEZ",
+      "numero": "6",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MIGUELFUE",
+      "nombre": "MIGUEL FUENTES",
+      "numero": "5",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERGUZ",
+      "nombre": "JAVIER GUZMAN",
+      "numero": "8",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-PANTER06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LEONARDOF",
+      "nombre": "LEONARDO FUENTES",
+      "numero": "3",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JESUSMEDI",
+      "nombre": "JESUS MEDINA",
+      "numero": "43",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JORGERIOS",
+      "nombre": "JORGE RIOS",
+      "numero": "21",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAULBELTR",
+      "nombre": "RAUL BELTRAN",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERRUI",
+      "nombre": "JAVIER RUIZ",
+      "numero": "26",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOZA",
+      "nombre": "RODRIGO ZAMORA",
+      "numero": "20",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALBERTOGA",
+      "nombre": "ALBERTO GALINDO",
+      "numero": "5",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ADRIANDEL",
+      "nombre": "ADRIAN DELGADO",
+      "numero": "37",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MIGUELCAB",
+      "nombre": "MIGUEL CABRERA",
+      "numero": "14",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ARTURORAM",
+      "nombre": "ARTURO RAMIREZ",
+      "numero": "23",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERCHA",
+      "nombre": "JAVIER CHAVEZ",
+      "numero": "19",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINCAB",
+      "nombre": "MARTIN CABRERA",
+      "numero": "40",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-HALCON07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSEBELTR",
+      "nombre": "JOSE BELTRAN",
+      "numero": "53",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GUILLERMO",
+      "nombre": "GUILLERMO BELTRAN",
+      "numero": "7",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ARTUROSAN",
+      "nombre": "ARTURO SANCHEZ",
+      "numero": "48",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RICARDOMO",
+      "nombre": "RICARDO MORALES",
+      "numero": "19",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAULDUART",
+      "nombre": "RAUL DUARTE",
+      "numero": "22",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SALVADORG",
+      "nombre": "SALVADOR GUTIERREZ",
+      "numero": "55",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FELIPECOR",
+      "nombre": "FELIPE CORTES",
+      "numero": "17",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JESUSGUTI",
+      "nombre": "JESUS GUTIERREZ",
+      "numero": "28",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LUISGARCI",
+      "nombre": "LUIS GARCIA",
+      "numero": "50",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARRUIZ",
+      "nombre": "OMAR RUIZ",
+      "numero": "11",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINCON",
+      "nombre": "MARTIN CONTRERAS",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IGNACIOGA",
+      "nombre": "IGNACIO GARCIA",
+      "numero": "8",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASFLOR",
+      "nombre": "TOMAS FLORES",
+      "numero": "35",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "VICTORESP",
+      "nombre": "VICTOR ESPINOZA",
+      "numero": "36",
+      "membresias": [
+        {
+          "categoria_id": "pf",
+          "equipo_id": "pf-TOROS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MANUELROD",
+      "nombre": "MANUEL RODRIGUEZ",
+      "numero": "20",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LUISALVAR",
+      "nombre": "LUIS ALVAREZ",
+      "numero": "14",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERBEL",
+      "nombre": "JAVIER BELTRAN",
+      "numero": "7",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "YAHIRCONT",
+      "nombre": "YAHIR CONTRERAS",
+      "numero": "27",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "WILFRIDOF",
+      "nombre": "WILFRIDO FLORES",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ROBERTOME",
+      "nombre": "ROBERTO MEDINA",
+      "numero": "2",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "WILFRIDOR",
+      "nombre": "WILFRIDO ROMERO",
+      "numero": "51",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOFI",
+      "nombre": "RODRIGO FIERRO",
+      "numero": "52",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HECTORTOR",
+      "nombre": "HECTOR TORRES",
+      "numero": "45",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GERARDORO",
+      "nombre": "GERARDO RODRIGUEZ",
+      "numero": "55",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOVAR",
+      "nombre": "SERGIO VARGAS",
+      "numero": "53",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAFAELJIM",
+      "nombre": "RAFAEL JIMENEZ",
+      "numero": "15",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JUANBELTR",
+      "nombre": "JUAN BELTRAN",
+      "numero": "13",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-TUZOS01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HECTORLOP",
+      "nombre": "HECTOR LOPEZ",
+      "numero": "50",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAFAELZAM",
+      "nombre": "RAFAEL ZAMORA",
+      "numero": "33",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SALVADORC2",
+      "nombre": "SALVADOR CABRERA",
+      "numero": "22",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALEJANDRO",
+      "nombre": "ALEJANDRO RUIZ",
+      "numero": "12",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ARTUROROD",
+      "nombre": "ARTURO RODRIGUEZ",
+      "numero": "7",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLOALVA2",
+      "nombre": "PABLO ALVAREZ",
+      "numero": "47",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLOFUEN2",
+      "nombre": "PABLO FUENTES",
+      "numero": "8",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JORGEVARG",
+      "nombre": "JORGE VARGAS",
+      "numero": "17",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ULISESAGU",
+      "nombre": "ULISES AGUILAR",
+      "numero": "1",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HUGOIBARR",
+      "nombre": "HUGO IBARRA",
+      "numero": "48",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOVA",
+      "nombre": "RODRIGO VARGAS",
+      "numero": "24",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MIGUELBEL",
+      "nombre": "MIGUEL BELTRAN",
+      "numero": "40",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOSA",
+      "nombre": "RODRIGO SANCHEZ",
+      "numero": "20",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-VAQUER02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOME",
+      "nombre": "RODRIGO MEDINA",
+      "numero": "21",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASREYE",
+      "nombre": "TOMAS REYES",
+      "numero": "36",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "EDUARDOME",
+      "nombre": "EDUARDO MEDINA",
+      "numero": "43",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SALVADORF",
+      "nombre": "SALVADOR FIERRO",
+      "numero": "12",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JORGEJIME",
+      "nombre": "JORGE JIMENEZ",
+      "numero": "26",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSEJIMEN",
+      "nombre": "JOSE JIMENEZ",
+      "numero": "19",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLOESPI",
+      "nombre": "PABLO ESPINOZA",
+      "numero": "39",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALBERTOVE",
+      "nombre": "ALBERTO VEGA",
+      "numero": "29",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SALVADORC3",
+      "nombre": "SALVADOR CASTRO",
+      "numero": "33",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "WILFRIDOT",
+      "nombre": "WILFRIDO TORRES",
+      "numero": "6",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FELIPEBEL",
+      "nombre": "FELIPE BELTRAN",
+      "numero": "41",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "DANIELGON",
+      "nombre": "DANIEL GONZALEZ",
+      "numero": "53",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SALVADORJ",
+      "nombre": "SALVADOR JIMENEZ",
+      "numero": "15",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CAMOTE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JUANRODRI",
+      "nombre": "JUAN RODRIGUEZ",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "NESTORROB",
+      "nombre": "NESTOR ROBLES",
+      "numero": "5",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OSCARGUTI",
+      "nombre": "OSCAR GUTIERREZ",
+      "numero": "37",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ULISESCAM",
+      "nombre": "ULISES CAMACHO",
+      "numero": "25",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IVANGOMEZ",
+      "nombre": "IVAN GOMEZ",
+      "numero": "10",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASGARC",
+      "nombre": "TOMAS GARCIA",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "YAHIRAGUI",
+      "nombre": "YAHIR AGUILAR",
+      "numero": "15",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASRIOS",
+      "nombre": "TOMAS RIOS",
+      "numero": "30",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IGNACIOGO",
+      "nombre": "IGNACIO GOMEZ",
+      "numero": "55",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ADRIANRAM",
+      "nombre": "ADRIAN RAMIREZ",
+      "numero": "52",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGORI",
+      "nombre": "RODRIGO RIOS",
+      "numero": "36",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALBERTOGA2",
+      "nombre": "ALBERTO GALINDO",
+      "numero": "29",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-SULTAN04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FELIPEAGU",
+      "nombre": "FELIPE AGUILAR",
+      "numero": "54",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINTOR",
+      "nombre": "MARTIN TORRES",
+      "numero": "48",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINRUI",
+      "nombre": "MARTIN RUIZ",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARMORAL",
+      "nombre": "OMAR MORALES",
+      "numero": "50",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "EMILIOGUT",
+      "nombre": "EMILIO GUTIERREZ",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINLOP",
+      "nombre": "MARTIN LOPEZ",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERMOR",
+      "nombre": "JAVIER MORALES",
+      "numero": "22",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HUGOGONZA",
+      "nombre": "HUGO GONZALEZ",
+      "numero": "9",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIORAM",
+      "nombre": "SERGIO RAMOS",
+      "numero": "45",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ULISESCAS",
+      "nombre": "ULISES CASTRO",
+      "numero": "5",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OSCARROME",
+      "nombre": "OSCAR ROMERO",
+      "numero": "35",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OSCARHERN",
+      "nombre": "OSCAR HERNANDEZ",
+      "numero": "14",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GERARDORO2",
+      "nombre": "GERARDO ROBLES",
+      "numero": "38",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JUANGALIN",
+      "nombre": "JUAN GALINDO",
+      "numero": "37",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-LEONES05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSEALVAR",
+      "nombre": "JOSE ALVAREZ",
+      "numero": "20",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OSCARCABR",
+      "nombre": "OSCAR CABRERA",
+      "numero": "48",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HUGOFUENT",
+      "nombre": "HUGO FUENTES",
+      "numero": "15",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOMOR",
+      "nombre": "SERGIO MORALES",
+      "numero": "28",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JUANRAMOS",
+      "nombre": "JUAN RAMOS",
+      "numero": "22",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SALVADORG2",
+      "nombre": "SALVADOR GUZMAN",
+      "numero": "47",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ADRIANRAM2",
+      "nombre": "ADRIAN RAMIREZ",
+      "numero": "40",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JUANGUZMA",
+      "nombre": "JUAN GUZMAN",
+      "numero": "38",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOMA",
+      "nombre": "RODRIGO MARTINEZ",
+      "numero": "6",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLORAMI",
+      "nombre": "PABLO RAMIREZ",
+      "numero": "30",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "CARLOSRUI",
+      "nombre": "CARLOS RUIZ",
+      "numero": "25",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAULVEGA",
+      "nombre": "RAUL VEGA",
+      "numero": "21",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "XIMENARAM",
+      "nombre": "XIMENA RAMOS",
+      "numero": "18",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-CIMARR06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JESUSNUNE",
+      "nombre": "JESUS NUNEZ",
+      "numero": "2",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HUGOHERNA",
+      "nombre": "HUGO HERNANDEZ",
+      "numero": "23",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PEDROLOPE2",
+      "nombre": "PEDRO LOPEZ",
+      "numero": "50",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LUISGALIN",
+      "nombre": "LUIS GALINDO",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JUANDELGA",
+      "nombre": "JUAN DELGADO",
+      "numero": "10",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MANUELNUN",
+      "nombre": "MANUEL NUNEZ",
+      "numero": "43",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JORGECAST",
+      "nombre": "JORGE CASTRO",
+      "numero": "30",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ARTUROROB",
+      "nombre": "ARTURO ROBLES",
+      "numero": "24",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARCOFUEN",
+      "nombre": "MARCO FUENTES",
+      "numero": "48",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALEJANDRO2",
+      "nombre": "ALEJANDRO ROBLES",
+      "numero": "53",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GUILLERMO2",
+      "nombre": "GUILLERMO PEREZ",
+      "numero": "38",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GUILLERMO3",
+      "nombre": "GUILLERMO SILVA",
+      "numero": "44",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IVANDUART",
+      "nombre": "IVAN DUARTE",
+      "numero": "13",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-ESCORP07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASGUTI",
+      "nombre": "TOMAS GUTIERREZ",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASROBL",
+      "nombre": "TOMAS ROBLES",
+      "numero": "20",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARCOSANC",
+      "nombre": "MARCO SANCHEZ",
+      "numero": "51",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LUISALVAR2",
+      "nombre": "LUIS ALVAREZ",
+      "numero": "35",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOCH",
+      "nombre": "RODRIGO CHAVEZ",
+      "numero": "5",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PEDROROME",
+      "nombre": "PEDRO ROMERO",
+      "numero": "1",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "EMILIOPER",
+      "nombre": "EMILIO PEREZ",
+      "numero": "28",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARVEGA",
+      "nombre": "OMAR VEGA",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLODIAZ2",
+      "nombre": "PABLO DIAZ",
+      "numero": "47",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PEDROMORA",
+      "nombre": "PEDRO MORALES",
+      "numero": "40",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "YAHIRNUNE",
+      "nombre": "YAHIR NUNEZ",
+      "numero": "30",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "VICENTEES",
+      "nombre": "VICENTE ESPINOZA",
+      "numero": "18",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERGON",
+      "nombre": "JAVIER GONZALEZ",
+      "numero": "29",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "XIMENAVEG",
+      "nombre": "XIMENA VEGA",
+      "numero": "37",
+      "membresias": [
+        {
+          "categoria_id": "sf",
+          "equipo_id": "sf-COYOTE08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GERARDORO3",
+      "nombre": "GERARDO ROMERO",
+      "numero": "2",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALBERTODI",
+      "nombre": "ALBERTO DIAZ",
+      "numero": "32",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAFAELRUI",
+      "nombre": "RAFAEL RUIZ",
+      "numero": "22",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARCOCAMA",
+      "nombre": "MARCO CAMACHO",
+      "numero": "18",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSERIOS",
+      "nombre": "JOSE RIOS",
+      "numero": "13",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIEREST",
+      "nombre": "JAVIER ESTRADA",
+      "numero": "27",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IGNACIOGA2",
+      "nombre": "IGNACIO GALINDO",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "CESARZAMO",
+      "nombre": "CESAR ZAMORA",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINMAR",
+      "nombre": "MARTIN MARTINEZ",
+      "numero": "6",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOGUZ",
+      "nombre": "SERGIO GUZMAN",
+      "numero": "45",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GUILLERMO4",
+      "nombre": "GUILLERMO BELTRAN",
+      "numero": "38",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "CESARCONT",
+      "nombre": "CESAR CONTRERAS",
+      "numero": "34",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLOFIER",
+      "nombre": "PABLO FIERRO",
+      "numero": "36",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAFAELCAM",
+      "nombre": "RAFAEL CAMACHO",
+      "numero": "30",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-CENTAU01",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ARTUROORT",
+      "nombre": "ARTURO ORTIZ",
+      "numero": "8",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "EDUARDOME2",
+      "nombre": "EDUARDO MENDOZA",
+      "numero": "48",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "XIMENACAM",
+      "nombre": "XIMENA CAMACHO",
+      "numero": "12",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAULFIERR",
+      "nombre": "RAUL FIERRO",
+      "numero": "31",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "VICENTEES2",
+      "nombre": "VICENTE ESPINOZA",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARCOREYE",
+      "nombre": "MARCO REYES",
+      "numero": "7",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAMONORTI",
+      "nombre": "RAMON ORTIZ",
+      "numero": "24",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GUILLERMO5",
+      "nombre": "GUILLERMO GARCIA",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MANUELMOR",
+      "nombre": "MANUEL MORALES",
+      "numero": "3",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IGNACIORE",
+      "nombre": "IGNACIO REYES",
+      "numero": "45",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARGALIN",
+      "nombre": "OMAR GALINDO",
+      "numero": "32",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSESILVA",
+      "nombre": "JOSE SILVA",
+      "numero": "19",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "CESARSALA",
+      "nombre": "CESAR SALAZAR",
+      "numero": "22",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-SERPIE02",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ARTURONUN",
+      "nombre": "ARTURO NUNEZ",
+      "numero": "8",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IVANCORTE",
+      "nombre": "IVAN CORTES",
+      "numero": "5",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARIBARR",
+      "nombre": "OMAR IBARRA",
+      "numero": "4",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RICARDOSI",
+      "nombre": "RICARDO SILVA",
+      "numero": "20",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERSAN",
+      "nombre": "JAVIER SANCHEZ",
+      "numero": "36",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARCOFUEN2",
+      "nombre": "MARCO FUENTES",
+      "numero": "51",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOROB",
+      "nombre": "SERGIO ROBLES",
+      "numero": "34",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINSAL",
+      "nombre": "MARTIN SALAZAR",
+      "numero": "38",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GUILLERMO6",
+      "nombre": "GUILLERMO SILVA",
+      "numero": "40",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "NESTORFIE",
+      "nombre": "NESTOR FIERRO",
+      "numero": "7",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARCASTR",
+      "nombre": "OMAR CASTRO",
+      "numero": "17",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JESUSTORR",
+      "nombre": "JESUS TORRES",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-TRIGUE03",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MIGUELTOR",
+      "nombre": "MIGUEL TORRES",
+      "numero": "1",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINCAM",
+      "nombre": "MARTIN CAMACHO",
+      "numero": "39",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAMONRODR",
+      "nombre": "RAMON RODRIGUEZ",
+      "numero": "15",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ULISESREY",
+      "nombre": "ULISES REYES",
+      "numero": "45",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MIGUELIBA",
+      "nombre": "MIGUEL IBARRA",
+      "numero": "17",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LEONARDOB",
+      "nombre": "LEONARDO BELTRAN",
+      "numero": "52",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PABLOSANC",
+      "nombre": "PABLO SANCHEZ",
+      "numero": "35",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PEDROFLOR",
+      "nombre": "PEDRO FLORES",
+      "numero": "18",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MIGUELHER",
+      "nombre": "MIGUEL HERNANDEZ",
+      "numero": "11",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARCOFIER",
+      "nombre": "MARCO FIERRO",
+      "numero": "53",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAMONSALA",
+      "nombre": "RAMON SALAZAR",
+      "numero": "8",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASJIME",
+      "nombre": "TOMAS JIMENEZ",
+      "numero": "26",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FELIPECAB",
+      "nombre": "FELIPE CABRERA",
+      "numero": "32",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JESUSFUEN",
+      "nombre": "JESUS FUENTES",
+      "numero": "3",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-PIÑERO04",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALBERTOFU",
+      "nombre": "ALBERTO FUENTES",
+      "numero": "17",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JESUSORTI2",
+      "nombre": "JESUS ORTIZ",
+      "numero": "44",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LEONARDOM",
+      "nombre": "LEONARDO MARTINEZ",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HECTORSIL",
+      "nombre": "HECTOR SILVA",
+      "numero": "3",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "CESARRIOS",
+      "nombre": "CESAR RIOS",
+      "numero": "42",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HECTORDIA",
+      "nombre": "HECTOR DIAZ",
+      "numero": "38",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARCORTE",
+      "nombre": "OMAR CORTES",
+      "numero": "6",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAFAELMED",
+      "nombre": "RAFAEL MEDINA",
+      "numero": "22",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RODRIGOPE",
+      "nombre": "RODRIGO PEREZ",
+      "numero": "55",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "DANIELMED",
+      "nombre": "DANIEL MEDINA",
+      "numero": "45",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAMONBELT",
+      "nombre": "RAMON BELTRAN",
+      "numero": "26",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LUISVEGA",
+      "nombre": "LUIS VEGA",
+      "numero": "21",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALBERTOSA",
+      "nombre": "ALBERTO SANCHEZ",
+      "numero": "50",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FELIPEGAR",
+      "nombre": "FELIPE GARCIA",
+      "numero": "43",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VIKING05",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OSCARHERN2",
+      "nombre": "OSCAR HERNANDEZ",
+      "numero": "13",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "VICTORDEL",
+      "nombre": "VICTOR DELGADO",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARSALAZ",
+      "nombre": "OMAR SALAZAR",
+      "numero": "4",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HECTORCON",
+      "nombre": "HECTOR CONTRERAS",
+      "numero": "9",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINCAM2",
+      "nombre": "MARTIN CAMACHO",
+      "numero": "32",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JUANGUTIE",
+      "nombre": "JUAN GUTIERREZ",
+      "numero": "39",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ULISESTOR",
+      "nombre": "ULISES TORRES",
+      "numero": "20",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JOSECONTR",
+      "nombre": "JOSE CONTRERAS",
+      "numero": "27",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOSAN",
+      "nombre": "SERGIO SANCHEZ",
+      "numero": "30",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PEDROFLOR2",
+      "nombre": "PEDRO FLORES",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FELIPEDUA",
+      "nombre": "FELIPE DUARTE",
+      "numero": "18",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "CESARNUNE",
+      "nombre": "CESAR NUNEZ",
+      "numero": "16",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "IGNACIOFL",
+      "nombre": "IGNACIO FLORES",
+      "numero": "25",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-VENADO06",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FELIPEFIE",
+      "nombre": "FELIPE FIERRO",
+      "numero": "9",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HECTORROB",
+      "nombre": "HECTOR ROBLES",
+      "numero": "51",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "DANIELPEN",
+      "nombre": "DANIEL PENA",
+      "numero": "18",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RAMONESTR",
+      "nombre": "RAMON ESTRADA",
+      "numero": "20",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "LEONARDOB2",
+      "nombre": "LEONARDO BELTRAN",
+      "numero": "32",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "MARTINCAB2",
+      "nombre": "MARTIN CABRERA",
+      "numero": "31",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "DANIELCON",
+      "nombre": "DANIEL CONTRERAS",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GERARDOVE",
+      "nombre": "GERARDO VEGA",
+      "numero": "21",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "TOMASGOME",
+      "nombre": "TOMAS GOMEZ",
+      "numero": "37",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOROB2",
+      "nombre": "SERGIO ROBLES",
+      "numero": "27",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "ALBERTOFI",
+      "nombre": "ALBERTO FIERRO",
+      "numero": "46",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GERARDOBE",
+      "nombre": "GERARDO BELTRAN",
+      "numero": "53",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RICARDOCO",
+      "nombre": "RICARDO CORTES",
+      "numero": "3",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FELIPEESP",
+      "nombre": "FELIPE ESPINOZA",
+      "numero": "22",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-NARANJ07",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FRANCISCO2",
+      "nombre": "FRANCISCO RIOS",
+      "numero": "30",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "VICENTEFL",
+      "nombre": "VICENTE FLORES",
+      "numero": "27",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "RICARDOLO",
+      "nombre": "RICARDO LOPEZ",
+      "numero": "31",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "DANIELDEL",
+      "nombre": "DANIEL DELGADO",
+      "numero": "45",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "PEDROGONZ",
+      "nombre": "PEDRO GONZALEZ",
+      "numero": "55",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SALVADORC4",
+      "nombre": "SALVADOR CABRERA",
+      "numero": "25",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "OMARDUART",
+      "nombre": "OMAR DUARTE",
+      "numero": "49",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "HUGORODRI",
+      "nombre": "HUGO RODRIGUEZ",
+      "numero": "40",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "JAVIERGUT",
+      "nombre": "JAVIER GUTIERREZ",
+      "numero": "44",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "SERGIOFIE",
+      "nombre": "SERGIO FIERRO",
+      "numero": "6",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FRANCISCO3",
+      "nombre": "FRANCISCO GALINDO",
+      "numero": "41",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "FRANCISCO4",
+      "nombre": "FRANCISCO SALAZAR",
+      "numero": "11",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    },
+    {
+      "id": "GUILLERMO7",
+      "nombre": "GUILLERMO MARTINEZ",
+      "numero": "3",
+      "membresias": [
+        {
+          "categoria_id": "sinf",
+          "equipo_id": "sinf-BRAVOS08",
+          "temporada": "2026-2"
+        }
+      ]
+    }
+  ]
+}

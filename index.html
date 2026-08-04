@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JK77 Caborca — Calendario</title>
+<meta name="description" content="Rol de la semana, resultados y jugador destacado de cada partido.">
+
+<link rel="icon" type="image/png" href="img/equipos/logo-jk77.png">
+<link rel="apple-touch-icon" href="img/equipos/logo-jk77.png">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="JK77 Caborca — Calendario">
+<meta property="og:description" content="Rol de la semana, resultados y jugador destacado de cada partido.">
+<meta property="og:image" content="https://jk77caborca.online/img/equipos/logo-jk77.png">
+<meta property="og:url" content="https://jk77caborca.online/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="JK77 Caborca — Calendario">
+<meta name="twitter:description" content="Rol de la semana, resultados y jugador destacado de cada partido.">
+<meta name="twitter:image" content="https://jk77caborca.online/img/equipos/logo-jk77.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="brand">
+        <img src="img/equipos/logo-jk77.png" alt="JK77 Caborca" class="brand__mark">
+        <div>
+          <div class="brand__name">JK77</div>
+          <div class="brand__sub">Liga de Béisbol Caborca</div>
+        </div>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html" class="active">Calendario</a>
+        <a href="standing/index.html">Standing</a>
+        <a href="equipos/index.html">Equipos</a>
+        <a href="rankings/index.html">Rankings</a>
+        <a href="comparar/index.html">Comparar</a>
+        <a href="playoffs/index.html">Playoffs</a>
+        <a href="lideres/index.html">Líderes</a>
+        <a href="dashboard/index.html">Dashboard</a>
+        <a href="noticias/index.html">Noticias</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero__inner">
+      <div class="hero__eyebrow">Temporada 2026</div>
+      <h1 class="hero__title">Calendario de Juegos</h1>
+      <p class="hero__sub">Rol de la semana, resultados y jugador destacado de cada partido.</p>
+    </div>
+  </div>
+
+  <div id="proximo-juego"></div>
+
+  <div class="controles">
+    <div class="tabs" id="tabs"></div>
+    <div id="temporada-selector"></div>
+  </div>
+
+  <main class="page">
+    <div id="contenido"></div>
+  </main>
+
+  <div class="patrocinadores" id="patrocinadores"></div>
+
+  <footer class="site-footer">
+    © 2026 JK77 Caborca — Liga de Béisbol
+  </footer>
+
+  <script src="js/datos.js"></script>
+  <script src="js/calendario.js"></script>
+</body>
+</html>

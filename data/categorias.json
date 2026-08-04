@@ -1,0 +1,5 @@
+[
+  { "id": "pf", "nombre": "Primera Fuerza", "dia_regular": "Domingo", "etiqueta_mvp": "Jugador Más Valioso", "orden": 1 },
+  { "id": "sf", "nombre": "Segunda Fuerza", "dia_regular": "Domingo", "etiqueta_mvp": "Jugador Más Valioso", "orden": 2 },
+  { "id": "sinf", "nombre": "Sin Fuerza", "dia_regular": "Sábado", "etiqueta_mvp": "Jugador Más Valioso", "orden": 3 }
+]

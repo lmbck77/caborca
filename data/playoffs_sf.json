@@ -1,0 +1,83 @@
+{
+  "series": [
+    {
+      "id": "sf-semiA",
+      "temporada": "2026-2",
+      "ronda": "Semifinal",
+      "equipoA": "sf-CIMARR06",
+      "equipoB": "sf-COYOTE08",
+      "juegos": [
+        {
+          "jugado": "true",
+          "numero": 1,
+          "fecha": "2026-08-23",
+          "marcador_a": 5,
+          "marcador_b": 0
+        },
+        {
+          "jugado": "true",
+          "numero": 2,
+          "fecha": "2026-08-30",
+          "marcador_a": 6,
+          "marcador_b": 0
+        }
+      ],
+      "mvp_serie": ""
+    },
+    {
+      "id": "sf-semiB",
+      "temporada": "2026-2",
+      "ronda": "Semifinal",
+      "equipoA": "sf-SULTAN04",
+      "equipoB": "sf-TUZOS01",
+      "juegos": [
+        {
+          "jugado": "true",
+          "numero": 1,
+          "fecha": "2026-08-23",
+          "marcador_a": 7,
+          "marcador_b": 6
+        },
+        {
+          "jugado": "true",
+          "numero": 2,
+          "fecha": "2026-08-30",
+          "marcador_a": 2,
+          "marcador_b": 6
+        },
+        {
+          "jugado": "true",
+          "numero": 3,
+          "fecha": "2026-09-06",
+          "marcador_a": 4,
+          "marcador_b": 1
+        }
+      ],
+      "mvp_serie": ""
+    },
+    {
+      "id": "sf-final",
+      "temporada": "2026-2",
+      "ronda": "Final",
+      "equipoA": "sf-CIMARR06",
+      "equipoB": "sf-SULTAN04",
+      "juegos": [
+        {
+          "jugado": "true",
+          "numero": 1,
+          "fecha": "2026-08-23",
+          "marcador_a": 4,
+          "marcador_b": 3
+        },
+        {
+          "jugado": "true",
+          "numero": 2,
+          "fecha": "2026-08-30",
+          "marcador_a": 5,
+          "marcador_b": 0
+        }
+      ],
+      "mvp_serie": "JOSE ALVAREZ"
+    }
+  ]
+}

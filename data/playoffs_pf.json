@@ -1,0 +1,83 @@
+{
+  "series": [
+    {
+      "id": "pf-semiA",
+      "temporada": "2026-2",
+      "ronda": "Semifinal",
+      "equipoA": "pf-HALCON07",
+      "equipoB": "pf-CAÑERO01",
+      "juegos": [
+        {
+          "jugado": "true",
+          "numero": 1,
+          "fecha": "2026-08-23",
+          "marcador_a": 6,
+          "marcador_b": 3
+        },
+        {
+          "jugado": "true",
+          "numero": 2,
+          "fecha": "2026-08-30",
+          "marcador_a": 2,
+          "marcador_b": 1
+        }
+      ],
+      "mvp_serie": ""
+    },
+    {
+      "id": "pf-semiB",
+      "temporada": "2026-2",
+      "ronda": "Semifinal",
+      "equipoA": "pf-AGUILA03",
+      "equipoB": "pf-TOROS08",
+      "juegos": [
+        {
+          "jugado": "true",
+          "numero": 1,
+          "fecha": "2026-08-23",
+          "marcador_a": 2,
+          "marcador_b": 5
+        },
+        {
+          "jugado": "true",
+          "numero": 2,
+          "fecha": "2026-08-30",
+          "marcador_a": 6,
+          "marcador_b": 7
+        }
+      ],
+      "mvp_serie": ""
+    },
+    {
+      "id": "pf-final",
+      "temporada": "2026-2",
+      "ronda": "Final",
+      "equipoA": "pf-HALCON07",
+      "equipoB": "pf-TOROS08",
+      "juegos": [
+        {
+          "jugado": "true",
+          "numero": 1,
+          "fecha": "2026-08-23",
+          "marcador_a": 7,
+          "marcador_b": 9
+        },
+        {
+          "jugado": "true",
+          "numero": 2,
+          "fecha": "2026-08-30",
+          "marcador_a": 5,
+          "marcador_b": 3
+        },
+        {
+          "jugado": "true",
+          "numero": 3,
+          "fecha": "2026-09-06",
+          "marcador_a": 7,
+          "marcador_b": 4
+        }
+      ],
+      "mvp_serie": "RAUL BELTRAN"
+    }
+  ]
+}
