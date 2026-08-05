@@ -362,7 +362,7 @@
       "pitcheo_local": [
         {
           "jugador": "TOMASVARG",
-          "ip": 7.0,
+          "ip": 7,
           "h": 11,
           "c": 6,
           "cl": 5,
@@ -769,7 +769,7 @@
       "pitcheo_local": [
         {
           "jugador": "RAFAELFUE",
-          "ip": 7.0,
+          "ip": 7,
           "h": 7,
           "c": 8,
           "cl": 7,
@@ -1189,7 +1189,7 @@
       "pitcheo_local": [
         {
           "jugador": "ALBERTORO",
-          "ip": 7.0,
+          "ip": 7,
           "h": 9,
           "c": 5,
           "cl": 4,
@@ -1201,7 +1201,7 @@
       "pitcheo_visita": [
         {
           "jugador": "ARTUROSAN",
-          "ip": 4.0,
+          "ip": 4,
           "h": 6,
           "c": 5,
           "cl": 5,
@@ -1211,7 +1211,7 @@
         },
         {
           "jugador": "GUILLERMO",
-          "ip": 3.0,
+          "ip": 3,
           "h": 8,
           "c": 2,
           "cl": 2,
@@ -1583,7 +1583,7 @@
       "pitcheo_local": [
         {
           "jugador": "SALVADORC",
-          "ip": 2.0,
+          "ip": 2,
           "h": 3,
           "c": 1,
           "cl": 1,
@@ -1593,7 +1593,7 @@
         },
         {
           "jugador": "JOSEIBARR",
-          "ip": 5.0,
+          "ip": 5,
           "h": 7,
           "c": 7,
           "cl": 4,
@@ -1605,7 +1605,7 @@
       "pitcheo_visita": [
         {
           "jugador": "JOSERAMOS",
-          "ip": 7.0,
+          "ip": 7,
           "h": 9,
           "c": 7,
           "cl": 6,
@@ -1999,7 +1999,7 @@
       "pitcheo_visita": [
         {
           "jugador": "TOMASVARG",
-          "ip": 7.0,
+          "ip": 7,
           "h": 6,
           "c": 5,
           "cl": 4,
@@ -2759,7 +2759,7 @@
       "pitcheo_local": [
         {
           "jugador": "ADRIANRIO",
-          "ip": 7.0,
+          "ip": 7,
           "h": 10,
           "c": 6,
           "cl": 6,
@@ -2771,7 +2771,7 @@
       "pitcheo_visita": [
         {
           "jugador": "VICENTESI",
-          "ip": 7.0,
+          "ip": 7,
           "h": 8,
           "c": 6,
           "cl": 4,
@@ -3130,7 +3130,7 @@
       "pitcheo_local": [
         {
           "jugador": "OMARDELGA",
-          "ip": 7.0,
+          "ip": 7,
           "h": 7,
           "c": 7,
           "cl": 6,
@@ -3152,7 +3152,7 @@
         },
         {
           "jugador": "ARTURORIO",
-          "ip": 2.0,
+          "ip": 2,
           "h": 2,
           "c": 2,
           "cl": 2,
@@ -3508,7 +3508,7 @@
       "pitcheo_local": [
         {
           "jugador": "RODRIGONU",
-          "ip": 3.0,
+          "ip": 3,
           "h": 0,
           "c": 4,
           "cl": 3,
@@ -3518,7 +3518,7 @@
         },
         {
           "jugador": "TOMASVARG",
-          "ip": 2.0,
+          "ip": 2,
           "h": 3,
           "c": 1,
           "cl": 1,
@@ -3528,7 +3528,7 @@
         },
         {
           "jugador": "ARTURORIO",
-          "ip": 2.0,
+          "ip": 2,
           "h": 5,
           "c": 3,
           "cl": 3,
@@ -3540,7 +3540,7 @@
       "pitcheo_visita": [
         {
           "jugador": "JORGERIOS",
-          "ip": 5.0,
+          "ip": 5,
           "h": 6,
           "c": 5,
           "cl": 4,
@@ -3550,7 +3550,7 @@
         },
         {
           "jugador": "JESUSMEDI",
-          "ip": 2.0,
+          "ip": 2,
           "h": 1,
           "c": 0,
           "cl": 0,
@@ -3909,7 +3909,7 @@
       "pitcheo_local": [
         {
           "jugador": "VICENTEVE",
-          "ip": 7.0,
+          "ip": 7,
           "h": 8,
           "c": 9,
           "cl": 6,
@@ -4313,7 +4313,7 @@
         },
         {
           "jugador": "ALBERTORO",
-          "ip": 2.0,
+          "ip": 2,
           "h": 4,
           "c": 1,
           "cl": 1,
@@ -4691,7 +4691,7 @@
       "pitcheo_local": [
         {
           "jugador": "RODRIGONU",
-          "ip": 3.0,
+          "ip": 3,
           "h": 4,
           "c": 3,
           "cl": 3,
@@ -4701,7 +4701,7 @@
         },
         {
           "jugador": "ARTURORIO",
-          "ip": 4.0,
+          "ip": 4,
           "h": 6,
           "c": 4,
           "cl": 4,
@@ -4713,7 +4713,7 @@
       "pitcheo_visita": [
         {
           "jugador": "VICENTESI",
-          "ip": 7.0,
+          "ip": 7,
           "h": 8,
           "c": 8,
           "cl": 8,
@@ -5108,7 +5108,7 @@
         },
         {
           "jugador": "GERARDOGO",
-          "ip": 2.0,
+          "ip": 2,
           "h": 1,
           "c": 3,
           "cl": 2,
@@ -5130,7 +5130,7 @@
       "pitcheo_visita": [
         {
           "jugador": "RICARDOMO",
-          "ip": 5.0,
+          "ip": 5,
           "h": 6,
           "c": 4,
           "cl": 4,
@@ -5140,7 +5140,7 @@
         },
         {
           "jugador": "GUILLERMO",
-          "ip": 2.0,
+          "ip": 2,
           "h": 1,
           "c": 2,
           "cl": 2,
@@ -5512,7 +5512,7 @@
       "pitcheo_local": [
         {
           "jugador": "LEONARDOF",
-          "ip": 3.0,
+          "ip": 3,
           "h": 3,
           "c": 5,
           "cl": 5,
@@ -5522,7 +5522,7 @@
         },
         {
           "jugador": "JESUSMEDI",
-          "ip": 2.0,
+          "ip": 2,
           "h": 3,
           "c": 3,
           "cl": 2,
@@ -5532,7 +5532,7 @@
         },
         {
           "jugador": "JORGERIOS",
-          "ip": 2.0,
+          "ip": 2,
           "h": 1,
           "c": 1,
           "cl": 1,
@@ -5926,7 +5926,7 @@
       "pitcheo_local": [
         {
           "jugador": "IVANHERNA",
-          "ip": 3.0,
+          "ip": 3,
           "h": 3,
           "c": 3,
           "cl": 2,
@@ -5936,7 +5936,7 @@
         },
         {
           "jugador": "JOSERAMOS",
-          "ip": 2.0,
+          "ip": 2,
           "h": 3,
           "c": 5,
           "cl": 4,
@@ -5946,7 +5946,7 @@
         },
         {
           "jugador": "RAMONAGUI2",
-          "ip": 2.0,
+          "ip": 2,
           "h": 4,
           "c": 0,
           "cl": 0,
@@ -6314,7 +6314,7 @@
       "pitcheo_local": [
         {
           "jugador": "RODRIGONU",
-          "ip": 3.0,
+          "ip": 3,
           "h": 4,
           "c": 3,
           "cl": 3,
@@ -6324,7 +6324,7 @@
         },
         {
           "jugador": "TOMASVARG",
-          "ip": 2.0,
+          "ip": 2,
           "h": 4,
           "c": 0,
           "cl": 0,
@@ -6334,7 +6334,7 @@
         },
         {
           "jugador": "RAULCABRE",
-          "ip": 2.0,
+          "ip": 2,
           "h": 2,
           "c": 2,
           "cl": 1,
@@ -6346,7 +6346,7 @@
       "pitcheo_visita": [
         {
           "jugador": "RAMONAGUI2",
-          "ip": 3.0,
+          "ip": 3,
           "h": 3,
           "c": 4,
           "cl": 3,
@@ -6356,7 +6356,7 @@
         },
         {
           "jugador": "OSCARCORT",
-          "ip": 4.0,
+          "ip": 4,
           "h": 4,
           "c": 2,
           "cl": 1,
@@ -6754,7 +6754,7 @@
       "pitcheo_local": [
         {
           "jugador": "JOSEIBARR",
-          "ip": 5.0,
+          "ip": 5,
           "h": 5,
           "c": 3,
           "cl": 3,
@@ -6764,7 +6764,7 @@
         },
         {
           "jugador": "SALVADORC",
-          "ip": 2.0,
+          "ip": 2,
           "h": 4,
           "c": 2,
           "cl": 1,
@@ -6776,7 +6776,7 @@
       "pitcheo_visita": [
         {
           "jugador": "RICARDOMO",
-          "ip": 7.0,
+          "ip": 7,
           "h": 10,
           "c": 7,
           "cl": 6,
@@ -7135,7 +7135,7 @@
       "pitcheo_local": [
         {
           "jugador": "GERARDOGO",
-          "ip": 7.0,
+          "ip": 7,
           "h": 8,
           "c": 7,
           "cl": 6,
@@ -7157,7 +7157,7 @@
         },
         {
           "jugador": "LEONARDOF",
-          "ip": 2.0,
+          "ip": 2,
           "h": 3,
           "c": 1,
           "cl": 1,
@@ -7535,7 +7535,7 @@
       "pitcheo_visita": [
         {
           "jugador": "OSCARCORT",
-          "ip": 7.0,
+          "ip": 7,
           "h": 8,
           "c": 7,
           "cl": 7,
@@ -7907,7 +7907,7 @@
       "pitcheo_local": [
         {
           "jugador": "JOSEIBARR",
-          "ip": 7.0,
+          "ip": 7,
           "h": 9,
           "c": 7,
           "cl": 6,
@@ -7919,7 +7919,7 @@
       "pitcheo_visita": [
         {
           "jugador": "JORGERIOS",
-          "ip": 7.0,
+          "ip": 7,
           "h": 7,
           "c": 7,
           "cl": 4,
@@ -8317,7 +8317,7 @@
       "pitcheo_local": [
         {
           "jugador": "TOMASCONT",
-          "ip": 2.0,
+          "ip": 2,
           "h": 1,
           "c": 2,
           "cl": 2,
@@ -8349,7 +8349,7 @@
       "pitcheo_visita": [
         {
           "jugador": "ADRIANRIO",
-          "ip": 7.0,
+          "ip": 7,
           "h": 9,
           "c": 9,
           "cl": 7,
@@ -8750,7 +8750,7 @@
         },
         {
           "jugador": "RAMONAGUI2",
-          "ip": 2.0,
+          "ip": 2,
           "h": 0,
           "c": 2,
           "cl": 2,
@@ -9144,7 +9144,7 @@
       "pitcheo_visita": [
         {
           "jugador": "TOMASVARG",
-          "ip": 7.0,
+          "ip": 7,
           "h": 10,
           "c": 4,
           "cl": 3,
