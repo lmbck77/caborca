@@ -340,6 +340,7 @@ function mostrarMsg(texto, esError) {
   const msg = document.getElementById('msg');
   msg.textContent = texto;
   msg.className = 'cap-msg ' + (esError ? 'error' : 'ok');
+  if (esError) msg.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 function ocultarMsg() {
   const msg = document.getElementById('msg');
