@@ -1,5 +1,5 @@
-const OWNER = 'lmbck77';
-const REPO = 'caborca';
+const OWNER = 'REEMPLAZA_CON_TU_USUARIO_GITHUB';
+const REPO = 'REEMPLAZA_CON_TU_REPO';
 const BRANCH = 'main';
 
 const CATEGORIAS_CAP = [
@@ -30,7 +30,7 @@ function actualizarEstadoToken() {
     estado.className = 'estado ok';
   }
 }
-document.getElementById('token').addEventListener('change', (e) => {
+document.getElementById('token').addEventListener('input', (e) => {
   localStorage.setItem('jk77_gh_token', e.target.value.trim());
   actualizarEstadoToken();
 });
@@ -39,9 +39,16 @@ async function ghFetch(path) {
   const res = await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${path}?ref=${BRANCH}`, {
     headers: { Authorization: `Bearer ${token()}` },
   });
-  if (!res.ok) throw new Error(`No se pudo leer ${path} (${res.status})`);
+  if (res.status === 401) throw new Error('Token inválido o expirado. Genera uno nuevo en GitHub y pégalo arriba.');
+  if (res.status === 404) throw new Error(`No se encontró ${path} en ${OWNER}/${REPO} (rama "${BRANCH}"). Revisa que OWNER, REPO y el nombre de la rama sean exactos, y que el token tenga acceso a ESTE repositorio.`);
+  if (res.status === 403) throw new Error('Acceso denegado (403). El token no tiene permiso "Contents: Read and write" sobre este repositorio, o se llegó al límite de peticiones.');
+  if (!res.ok) throw new Error(`No se pudo leer ${path} (código ${res.status})`);
   const data = await res.json();
-  const contenido = JSON.parse(decodeURIComponent(escape(atob(data.content))));
+  // GitHub devuelve el contenido en base64 partido en líneas de 60
+  // caracteres — hay que quitar los saltos de línea antes de decodificar,
+  // si no atob() truena (este era el bug real, no el token).
+  const base64Limpio = data.content.replace(/\s/g, '');
+  const contenido = JSON.parse(decodeURIComponent(escape(atob(base64Limpio))));
   return { sha: data.sha, contenido };
 }
 
@@ -104,7 +111,7 @@ async function cargarJuegosDeCategoria() {
         return `<option value="${j.id}">${j.fecha} — ${nombreEquipo(j.local)} vs ${nombreEquipo(j.visita)}${marcador}</option>`;
       }).join('');
   } catch (err) {
-    selJuego.innerHTML = '<option value="">Error al cargar (revisa tu token)</option>';
+    selJuego.innerHTML = '<option value="">Error al cargar</option>';
     mostrarMsg(err.message, true);
   }
 }
